@@ -1,6 +1,6 @@
 {
-  "name": "starter-nextjs",
-  "version": "0.1.0",
+  "name": "app-name",
+  "version": "0.0.0",
   "private": true,
   "scripts": {
     "dev": "next dev",
@@ -9,19 +9,19 @@
     "lint": "eslint"
   },
   "dependencies": {
-    "next": "16.5.1",
-    "react": "19.3.1",
-    "react-dom": "19.3.1"
+    "next": "catalog:prod",
+    "react": "catalog:prod",
+    "react-dom": "catalog:prod"
   },
   "devDependencies": {
-    "@tailwindcss/turbopack": "4.3.3",
-    "@types/node": "^20",
-    "@types/react": "^19",
-    "@types/react-dom": "^19",
-    "eslint": "^10",
-    "eslint-config-next": "16.5.1",
-    "tailwindcss": "4.3.3",
-    "typescript": "^5"
+    "@tailwindcss/turbopack": "catalog:dev",
+    "@types/node": "catalog:dev",
+    "@types/react": "catalog:dev",
+    "@types/react-dom": "catalog:dev",
+    "eslint": "catalog:dev",
+    "eslint-config-next": "catalog:dev",
+    "tailwindcss": "catalog:dev",
+    "typescript": "catalog:dev"
   },
   "packageManager": "pnpm@12.23.0"
 }
