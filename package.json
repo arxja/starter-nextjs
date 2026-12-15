@@ -1,12 +1,19 @@
 {
   "name": "app-name",
+  "type": "module",
   "version": "0.0.0",
   "private": true,
+  "packageManager": "pnpm@12.23.0",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "test": "vitest",
+    "test:unit": "vitest --project unit",
+    "test:integration": "vitest --project integration",
+    "test:components": "vitest --project components",
+    "test:run": "vitest run"
   },
   "dependencies": {
     "next": "catalog:prod",
@@ -14,14 +21,24 @@
     "react-dom": "catalog:prod"
   },
   "devDependencies": {
+    "@antfu/eslint-config": "catalog:dev",
     "@tailwindcss/turbopack": "catalog:dev",
+    "@testing-library/jest-dom": "catalog:dev",
+    "@testing-library/react": "catalog:dev",
+    "@testing-library/user-event": "catalog:dev",
     "@types/node": "catalog:dev",
     "@types/react": "catalog:dev",
     "@types/react-dom": "catalog:dev",
+    "@vitejs/plugin-react": "catalog:dev",
+    "@vitest/coverage-v8": "catalog:dev",
+    "@vitest/ui": "catalog:dev",
     "eslint": "catalog:dev",
     "eslint-config-next": "catalog:dev",
+    "eslint-plugin-slop": "catalog:dev",
+    "eslint-plugin-sonarjs": "catalog:dev",
+    "jsdom": "catalog:dev",
     "tailwindcss": "catalog:dev",
-    "typescript": "catalog:dev"
-  },
-  "packageManager": "pnpm@12.23.0"
+    "typescript": "catalog:dev",
+    "vitest": "catalog:dev"
+  }
 }
