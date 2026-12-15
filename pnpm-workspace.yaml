@@ -1,19 +1,34 @@
+catalogMode: prefer
+minimumReleaseAgeExcludePrune: true
+trustPolicy: no-downgrade
+shellEmulator: true
+
 allowBuilds:
   sharp: false
   unrs-resolver: false
 
-
-catalogs: 
-  dev: 
-    "@tailwindcss/turbopack": "4.3.3"
-    "@types/node": "^20"
-    "@types/react": "^19"
-    "@types/react-dom": "^19"
-    eslint: "^10"
-    eslint-config-next: "16.5.1"
-    tailwindcss: "4.3.3"
-    typescript: "^5"
+catalogs:
+  dev:
+    '@antfu/eslint-config': ^10.0.0
+    '@tailwindcss/turbopack': 4.3.3
+    '@testing-library/jest-dom': ^8.0.0
+    '@testing-library/react': ^16.3.3
+    '@testing-library/user-event': ^14.6.15
+    '@types/node': ^20
+    '@types/react': ^19
+    '@types/react-dom': ^19
+    '@vitejs/plugin-react': ^6.3.1
+    '@vitest/coverage-v8': ^5.1.2
+    '@vitest/ui': ^5.1.2
+    eslint: ^10
+    eslint-config-next: 16.5.1
+    eslint-plugin-slop: ^0.1.3
+    eslint-plugin-sonarjs: ^4.2.3
+    jsdom: ^31.3.0
+    tailwindcss: 4.3.3
+    typescript: ^5
+    vitest: ^5.1.2
   prod:
-    next: "16.5.1"
-    react: "19.3.1"
-    react-dom: "19.3.1"
+    next: 16.5.1
+    react: 19.3.1
+    react-dom: 19.3.1
